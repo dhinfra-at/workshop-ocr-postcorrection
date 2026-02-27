@@ -38,10 +38,10 @@ These notebooks were designed to run on the [DHInfra.at](https://dhinfra.at) GPU
 
 | Component | Role |
 |-----------|------|
-| **JupyterHub** | Notebook environment, one session per participant team |
-| **SLURM** | Batch scheduler managing GPU allocation in the background |
+| **[JupyterHub](https://jupyter.org/hub)** | Notebook environment, one session per participant team |
+| **[SLURM](https://slurm.schedmd.com/)** | Batch scheduler managing GPU allocation in the background |
 | **[llama-swap](https://github.com/mostlygeek/llama-swap)** | Model routing proxy — hot-swaps between student and teacher models on the same GPU |
-| **llama.cpp / vLLM** | Inference backends behind llama-swap |
+| **[llama.cpp](https://github.com/ggerganov/llama.cpp)** / **[vLLM](https://github.com/vllm-project/vllm)** | Inference backends behind llama-swap |
 
 ### Teacher Model
 
