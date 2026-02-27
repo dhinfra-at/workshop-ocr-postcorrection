@@ -1,0 +1,602 @@
+[
+  {
+    "clean": "Seńkowski Michael, M. & Ph. Dr.; für\ngerichtl. Chemie.",
+    "noisy": "Seńkowski Michae1, M. \n& Ph. Dr.; für\ngerichfl. Chernie."
+  },
+  {
+    "clean": "Olszewski Karl, v., EKO-R. 3., Ⓒ, ⊕C,\nPh. Dr., o. ö. Prof. der Chemie.",
+    "noisy": "Olszowski Karl, v.  EKO-R. 3., (C), dc,\nPh, Dr., o. ö. Pros. der Chemie."
+  },
+  {
+    "clean": "Kader Bronislaus, Ⓒ, ⊕C, M. Dr., o. ö.\nProf. für Chirurgie.",
+    "noisy": "Kader 8rouixlaus, Ⓒ, sC, M. Dr., o. ö.\nProf. für Chirurgic."
+  },
+  {
+    "clean": "37. Mielec.",
+    "noisy": "37. Mielec."
+  },
+  {
+    "clean": "Krzysztatowicz Franz, M. Dr.; Priv. Doz.\nfür venerische u. Hautkrankheiten, m.\nd. T. e. a. o. Prof.",
+    "noisy": "Krzyszlatowicz Franz, M. Dr.; Priv. Doa.\nfiir venerischc u. \nHautkrankheiten, m.\nd  T. e. a. o. Prot."
+  },
+  {
+    "clean": "Krawczyk Wenzel, Ph. Dr., a. o. Prof. für österr. u. allg. Geschichte.",
+    "noisy": "Krawczyk Wenzel, Ph  Dr.  a. o. Prof. für österr. u, allg. Gesehichto."
+  },
+  {
+    "clean": "Hess Philipp, FJO-Kt. m. St., EKO-R. 3., MVK., Ⓚ, D3., Ⓜ, ⊕C, prs. SLO. 2., rm. StO-Kd., ndl. NOO-Kd. m. Schw., Art. Gen. Ing.",
+    "noisy": "Hess Phi1ipp,, FJO-Kt. m. St., EKO-R. 3., MVK., (K), D3., nn, fC, prs  fLO. 2.,, rm. StO-Kd., ndl. NOd-Kd. m® schw.,, Art. Gen. Ing."
+  },
+  {
+    "clean": "Meister Johann, EKO-R. 3., FJO-R., Ⓒ, D3., Ⓜ, ⊕C, G. M.",
+    "noisy": "Meister Johann, EKO-R. 3.,\n FJO-R.  (C),, D3., @., @C, G. M."
+  },
+  {
+    "clean": "Kołodziej Johann, Ⓒ, ⊕C, Bez. Ob. Kmsr.",
+    "noisy": "Kołodziej Johamn, O, 3C,;, Bez. Ob. Kmsh."
+  },
+  {
+    "clean": "Haas Josef, FJO-R., GVK. m. K., Ⓜ, ⊕C, M. Dr., Ob. St. Arzt I. Kl. (Wien).",
+    "noisy": "Haas Josef, FJO-R., GVK. nn. K., @, 8c, M. Dr , Ob. St® Arzt l. Kl, (Wien)."
+  },
+  {
+    "clean": "Krumpholz Karl, GVK. m. K., Ⓜ, Ⓒ, ⊕C.",
+    "noisy": "Krurnpholz Karl, GVK. m. K., Ⓜ, (C), Gc."
+  },
+  {
+    "clean": "Kaminski Theodor, Ⓒ, ⊕C, Statth. Sekr., Leiter.",
+    "noisy": "Kanninski Theodor, ©®, oC, Statth. Sckr , Leiter."
+  },
+  {
+    "clean": "Gottscheer Raimund, Ⓒ, ⊕C.",
+    "noisy": "Gottscheer Raimund, Q, BC."
+  },
+  {
+    "clean": "Żukotyński Sigismund, Ⓒ, ⊕C,",
+    "noisy": "Żuhotyński aigismumd, Q, *Bc,"
+  },
+  {
+    "clean": "Kraus Sigismund, ⊕C, Bez. Kmsr.",
+    "noisy": "Kraus sigisaund,\n &C  Bez. Kmsr."
+  },
+  {
+    "clean": "Gąsiorowski Kasimir, Ⓜ, Ⓒ, ⊕C, Statth. Sekr.",
+    "noisy": "Gąsoorowski Kasimir  rm, Ⓒ, @C, Statth. 5ekr."
+  },
+  {
+    "clean": "Konopka v. Nowina Adam, Rit., Ⓜ, ⊕C,\nBez. Kmsr.",
+    "noisy": "aonopka v. Nowiua Avam, Rit.. rn, Bc,\nBez. Kmsr "
+  },
+  {
+    "clean": "Kudelski Boleslaus, Ⓜ, Ⓒ, ⊕C, Bez. Ob.\nKmsr.",
+    "noisy": "Kudelski Roleslaus, m, ©.  Gc, Bez  Ob.\nKmsr."
+  },
+  {
+    "clean": "Schromm Johann, Ⓒ, ⊕C, kais. R.",
+    "noisy": "Schromm Johann, [C], fC, kais. R."
+  },
+  {
+    "clean": "Trembałowicz Ceslaus, GVK. m. K., Ⓒ,\n⊕C, J. Dr., Statth. Sekr. (zuget.).",
+    "noisy": "Trembałowicz Cotlaus, GVK. m. K., o,\n3C,;, J. Dr., Statwh. Sokr. (zuget.)®"
+  },
+  {
+    "clean": "Ponikło Stanislaus, M. Dr., Priv. Doz.; für\nPropädeutik der inneren Krankheiten,\nm. d. T. e. a. o. Prof.",
+    "noisy": "Ponikło Stanis1aus, M. Dr., Prig® Doz.; fiir\nPropädeutik der inncren Krankhoitom,\nn. d. T, o. a. o. Prof."
+  },
+  {
+    "clean": "Łepkowski Johann, Rit. v., Ⓜ, Ⓒ, ⊕C,\nStatth. Sekr., Leiter.",
+    "noisy": "Łepkowski Johann, Rit. v., M, {cc}}, &C,\nStatfh. Sekr.  Leiter."
+  },
+  {
+    "clean": "Zieliński Adam, Ⓒ, ⊕C, Statth. Sekr. (zuget.).",
+    "noisy": "Zieliński Adam, C, dc, ftatth  Sekr. (zugot.)."
+  },
+  {
+    "clean": "Schmidt Josef, Ⓜ, Ⓒ, ⊕C.",
+    "noisy": "Schmidt Joses, N, C, gc."
+  },
+  {
+    "clean": "2. Alscher Eduard, FJO-R., Ⓜ, ⊕C, Mil. Ob. Intendant.",
+    "noisy": "2. Alseher Eduard, FJO-R., M, tC, Mil. Ob. 1ntendant."
+  },
+  {
+    "clean": "Milde Rudolf, Ⓜ, Ⓒ, ⊕C, Landw. Leut.",
+    "noisy": "Milde Rudols, @., ©., 3c, Landw. Leut."
+  },
+  {
+    "clean": "Korczyński Ludomil, M. Dr., Priv. Doz.;\nfür innere Krankheiten, m. d. T. e.\na. o. Prof.",
+    "noisy": "Korczyński Ludomil. M. Dr , Priv. Doz.;\nsür innere Krankheiten, m. d. T. e \na. o. Prof."
+  },
+  {
+    "clean": "Prokopczyc Julius, FJO-Kt., EKO-R. 3.,\nⒸ, ⊕C, Ebgr. der Städte Zaleszczyki u.\nHalicz, wie auch der Städte Trawnik\nu. Livno in Bosnien, Statth. R.. m.\nT. u. Char. e. H. R., Leiter der Bez.\nHptmschft.",
+    "noisy": "Prokopczyc Julius, FJO-Kt., EKO-R. 3 ,\n(C), 3c, Ebgr, der Städte Zaleszczyki u,\nHaiioz, wie auch der Städve Trawnik\nu. Livno in Bosnien, Statth. R.. m.\nT. u. Char, o. H. R ,, Leiter der Bez.\nHptmschft,"
+  },
+  {
+    "clean": "Rechl Friedrich, Ⓒ, Ⓜ, ⊕C, Rittm.",
+    "noisy": "Bochl Friedrich, Ⓒ, (M), By, Ritfm."
+  },
+  {
+    "clean": "52. Rohatyn.",
+    "noisy": "52. Rohatyn."
+  },
+  {
+    "clean": "Richter Leopold, Ⓒ, ⊕C, kais. R., m. T. u. Char. e. Dir.",
+    "noisy": "Richter Leipold, ©., fC, kais. R., m. T, u  Char. e. Dir."
+  },
+  {
+    "clean": "73. Zaleszczyki.",
+    "noisy": "73. Zaleszczyki "
+  },
+  {
+    "clean": "Bussjäger Julius, EKO-R. 3., FJO-R., MVK., D3., Ⓜ, ⊕C, G. M.",
+    "noisy": "Bussjäger Julius,, EKO-R. 3., FJO-R., MVK., D3., nn, tC, G. M."
+  },
+  {
+    "clean": "4. Hellebronth de Tiszabeö Anton, MVK., D3., Ⓜ, ⊕C, Oberstlt.",
+    "noisy": "4. Heiiebroufh de Tiszabeö Antou, MVK., D3., @,, gc, Oberstlt."
+  },
+  {
+    "clean": "Rozwadowski Johann Michael, ⊕C, o. ö.\nProf. der vergl. Sprachwissenschaft.",
+    "noisy": "Rozwadowski Johanm Michael, «BC, o. ö,\nPaof. der vorgl. Spoaxiwissensohaft."
+  },
+  {
+    "clean": "Franke Josef, Ⓜ, Ⓒ, ⊕C.",
+    "noisy": "Franke wosef, WY), ©., eC."
+  },
+  {
+    "clean": "Skarbek Ladislaus, Gf., Ⓒ, ⊕C, Bez.\nKmsr.",
+    "noisy": "Skarbek Ladislaus, Gf., O. tC. Rez.\nKmsr "
+  },
+  {
+    "clean": "Torosiewicz Theodor, Ⓒ, ⊕C, Statth.\nSekr., Leiter.",
+    "noisy": "Torosiewicz Theodor, {cc}}, *Bo, 5talth.\nSekr., Leiter."
+  },
+  {
+    "clean": "Jaworski Waleryan, ⊕C, M. Dr., o. ö. Prof.\nfür spez. med. Pathologie u. Therapie.",
+    "noisy": "Jaworski Waleqyal, Bo,, M. Dr.  o. o. Prof®\nfür spoz. med. Pathologie u. Therapie "
+  },
+  {
+    "clean": "1. Kutzlnigg Adolf, MVK., D3., Ⓜ, ⊕C, Oberst.",
+    "noisy": "1. Kutzluigg Adols, MVK., D3,, m, gc, Oberst,"
+  },
+  {
+    "clean": "Kryński Leo, M. Dr., Priv. Doz.; für\nChirurgie, m. d. T. e. a. o. Prof.",
+    "noisy": "Kryński Leo, M. Dr.  Priv. Doz.; für\nChirurgie, m, d. T. e. a. o. Prof."
+  },
+  {
+    "clean": "Sokołowski Marian, LO-R., Ⓒ, ⊕C,\npäpstl. GO-Kd., Ph. Dr., Mitgl. der\nAk. d. Wiss. in Krakau, o. ö. Prof. der\nKunstgeschichte, m. d. T. e. H. R.",
+    "noisy": "Sokołowski Marian, LO-R., [C], tC,\npäpstl. GO-Kd., Ph® Dr., Mitgl. der\nAk. d. Wiss. in Krakau, o. ö. Prof. dcr\nKunstgeschiehte, n. d. T. e. H  R,"
+  },
+  {
+    "clean": "Reder Bertold, FJO-R., Ⓒ, Ⓜ, ⊕C, M. Dr., St. Arzt.",
+    "noisy": "Keder Bvrtold, FJO-K., C, rn  3C,;, M. Dr., 5t  Arzt."
+  },
+  {
+    "clean": "69. Trembowla.",
+    "noisy": "69® Trembowla."
+  },
+  {
+    "clean": "Bocheński Emanuel, Ⓜ, Ⓒ, ⊕C, Statth.\nSekr., Leiter.",
+    "noisy": "Bocheński EnnanueI, (M), (C), eC  Statth,\nSekr., Leiter®"
+  },
+  {
+    "clean": "Rappe Emil, ⊕C, Bez. Kmsr.",
+    "noisy": "Rappe Emil, &C, Bez. Kmsr®"
+  },
+  {
+    "clean": "Błaszczyk Peter, Ⓒ, ⊕C, Bez. Hptm.",
+    "noisy": "Błaszczyk Peter, C, dc, 8qz. Hptm."
+  },
+  {
+    "clean": "Kopera Felix, Ph. Dr.; für Kulturge-\nschichte in Polen u. Ost-Europa.",
+    "noisy": "Kogera melix, Ph. Dr.; fiir Kulturge-\nschichte iu Polen u. Ost-Europa."
+  },
+  {
+    "clean": "Szajnocha Ladislaus, Ⓒ, ⊕C, rm. KO-\nKd., Ph. Dr., Mitgl. der Ak. d. Wiss.\nin Krakau, o. ö. Prof. für Geologie u.\nPaläontologie.",
+    "noisy": "Szajuocha Ladislaus, ,, ⊕C, rm. KO-\nKd., Ph. Dr., Mitgl. der Ak, d. Wiss.\nin Krakau. o. ö. Prof. tür Gcologie u,\nPaläontologie."
+  },
+  {
+    "clean": "Godlewski Emil, Ⓒ, ⊕C, Ph. Dr., Mitgl.\nder Ak. d. Wiss. in Krakau, o. ö. Prof.\nder Agrikulturchemie.",
+    "noisy": "Godiewski Emil, O, fC, Ph. Dr®, Mitgl®\nder Ak. d. Wiss. in xrakau, o. ö. Prof.\ndor Agriku1turchenie®"
+  },
+  {
+    "clean": "Bernad Hubert, Ⓒ, ⊕C.",
+    "noisy": "Bernad Hubert,, [C], 3C,;."
+  },
+  {
+    "clean": "Pietruski v. Siemuszowa Sigismund, Rit.,\nⓂ, Ⓒ, ⊕C, Käm., Bez. Hptm.",
+    "noisy": "Pietruski v. Siomuszowa Sigiskund, Rit.,\nⓂ. (C),, &C, Käm., Boz. Hptm®"
+  },
+  {
+    "clean": "Pulvermacher Ant., Ⓜ, Ⓒ, ⊕C.",
+    "noisy": "Pulvormacher Ant,, @, ,, @C."
+  },
+  {
+    "clean": "Se. Exz. Stanislaus Gf. Tarnowski, FJO-\nKt. m. St., Ⓒ, ⊕C, Ph. Dr., Gh. R.,\nMitgl. des Herrenh., Präsdt. der Ak.\nd. Wiss. in Krakau, Landt. Abg. u. Gem.\nR., o. ö. Prof. der poln. Sprache u.\nLiteratur.",
+    "noisy": "Se. Exz, Sqauirqaus Gf. Tarnowski, FJO-\nKf  m. St., (C), *Bc, Ph. Dr., Gg. R..\nMitgl. dos Herreuh., Präsdt  der Ak \nd. Wiss. im Kranau, Landl. Abg. u. Gem,\nR., o. ö. Prof. der poln. Sprache u.\nLiteratur."
+  },
+  {
+    "clean": "Privat-Dozenten.",
+    "noisy": "Privat-Dozenfen."
+  },
+  {
+    "clean": "Veltze Johann, Ⓒ, ⊕C, Bez. Hptm.",
+    "noisy": "Vcltzb Johaun, (C), Gc, Bez. Hptm®"
+  },
+  {
+    "clean": "Franz Karl, FJO-R., Ⓜ, ⊕C, M. Dr., Ob. St. Arzt II. Kl. (Wien).",
+    "noisy": "Franz Karl, FJO-R., @, BC, M. Dr., Ob. St. Arzt Il. Kl. (Wien)."
+  },
+  {
+    "clean": "Wojciechowski Zdzislaus, Ⓜ, Ⓒ, ⊕C, Bez. Hptm.",
+    "noisy": "Wojciechowski ZdzisIaus, M,, Q, fC, Boz. Hptm®"
+  },
+  {
+    "clean": "Goldschmidt Karl, Ⓒ, ⊕C.",
+    "noisy": "Go1dschmidt Karl, Ⓒ,, 8C."
+  },
+  {
+    "clean": "Zawadzki Ignaz, Ⓒ, ⊕C, Ebgr. der Stadt Kalwarya, Bez. Hptm.",
+    "noisy": "Zawadzko Ixnaz,, ,, ⊕C,, Ebgr. der Swadl Kaiwarya, Bez. Hptrn "
+  },
+  {
+    "clean": "Czepielewski Emil, FJO-R., Ⓜ, Ⓒ, ⊕C,\nBez. Hptm.",
+    "noisy": "CzepieIewski Emim, FcO-R., @, [C], *Bc,\nBez. lptm,"
+  },
+  {
+    "clean": "Kieszkowski Boguslaus, Rit. v., EKO-\nR. 3., Ⓜ, Ⓒ, ⊕C, Statth. R., Leiter der\nBez. Hptmschft.",
+    "noisy": "Kioszkowski Roguslvus, Rit. v., EKO-\nR  3., M, {cc}}, ⊕C, Statth  R., Leiter der\n8ez. Hptnnschft."
+  },
+  {
+    "clean": "Czerwiński Stanislaus, ⊕C, Bez. Kmsr.",
+    "noisy": "Czerwiński Slanislaus, ⊕C, Bez, Kmsr."
+  },
+  {
+    "clean": "Mehl Josef, Ⓒ, ⊕C.",
+    "noisy": "Meol Josef, ©, 3c."
+  },
+  {
+    "clean": "Lutosławski Vinzenz, Ph. Dr.; für Psycho-\nlogie, Logik u. Geschichte der griech.\nPhilosophie.",
+    "noisy": "Lulosławski Vinzonz, Ph. Dr.; für Psycho-\nlogie, Logik u. Gesclichto dcr griech®\nPhilosophie."
+  },
+  {
+    "clean": "Łepkowski Vinzenz, ⊕C, M. Dr., Priv.\nDoz.; für Zahnheilkde., m. d. T. e. a. o.\nProf.",
+    "noisy": "Łepkowski Vinzenz, ⊕C, M. Dr., Priv.\nDoz.; für Zahnheilkde., m.\n d. T. e. a. o.\nProf."
+  },
+  {
+    "clean": "Stępień Hieronymus, ⊕C, Bez. Kmsr.",
+    "noisy": "Svępień Hicrouymus, Gc,, Bez. Knsr."
+  },
+  {
+    "clean": "(Die Bez. Hptm. Stelle unbesetzt.)",
+    "noisy": "(Dic Bez. Hptm. Stelic tnbesetzt®)"
+  },
+  {
+    "clean": "74. Zbaraż.",
+    "noisy": "74. Zbaraż."
+  },
+  {
+    "clean": "Gall Rudolf, EKO-R. 3., Ⓒ, D3., Ⓜ, ⊕C, G. M.",
+    "noisy": "Gall Rudolf, EKO-R  3., ,, D3., @, gc, G. M."
+  },
+  {
+    "clean": "Rydel Viktor, GVK. m. K., Ⓒ, ⊕C, Statth.\nSekr., Leiter.",
+    "noisy": "Rydel Vikfor, GVK. m. K., [C], &C, ylalth®\nSekr., Leiter."
+  },
+  {
+    "clean": "Glaser Boleslaus, Ⓒ, ⊕C, Bez. Hptm.",
+    "noisy": "Glaser Bolesiaus, ©, B\nc, Bez. Hptnn."
+  },
+  {
+    "clean": "Mięsowicz Erwin, M. Dr.; für innere\nMedizin.",
+    "noisy": "Mięsowicz Erwin. M. Dr.; fur imuere\nMedizin."
+  },
+  {
+    "clean": "Rosner Alexander, ⊕C, M. Dr., o. ö. Prof.\nfür Geburtsh. u. Gynäkologie.",
+    "noisy": "Rosner Alexander, ⊕C, e. Dr., o. o, Prof.\nqür Geburtsh. u, Gynäkologie."
+  },
+  {
+    "clean": "888",
+    "noisy": "888"
+  },
+  {
+    "clean": "Jaki Anton, FJO-R., Ⓜ, ⊕C, Weltpriester der Erzdiözese Prag, gh. Käm. Sr. päpstl. Heil., E. Domh. beim Levanter Domkapitel.",
+    "noisy": "Jaki Aeton, FJO-R., @. &C, Woltpriestej der Erzdiözese Prag, gh. Käm. fr. päpstl. HeiI., E® \nDomh. beim Levanlcr Domkapite1."
+  },
+  {
+    "clean": "Bochenek Adam, ⊕C, M. Dr.; a. o. Prof.\nfür deskript. Anatomie.",
+    "noisy": "Bochenek Adan, Bc, M. Dr.; a, o. Prof®\nsür deskript. Anatonie."
+  },
+  {
+    "clean": "Creizenach Wilhelm Michael Anton,\nEKO-R. 3., Ⓒ, ⊕C, Ph. Dr., H. R.,\no. ö. Prof. der deutschen Sprache u.\nLiteratur.",
+    "noisy": "Creizenach Wi1helm Michael Anton,\nEKi-F. 3,, c,, &C, Ph. Dr , H® R®.\no. ö. Prot. der deutschen sprache u.\nLitcratur."
+  },
+  {
+    "clean": "Pokiński Nikolaus, Ⓜ, Ⓒ, ⊕C, Ebgr. der\nStadt Strzyżów, Bez. Hptm.",
+    "noisy": "Pokiński NikoIaus, M, {cc}}. tC,, Ebgr. der\nStadt Strzyzów,, Bez. Hptm."
+  },
+  {
+    "clean": "Kaliniewicz Miecislaus, Ⓜ, Ⓒ, ⊕C, Bez.\nHptm.",
+    "noisy": "Kaliniowicz Miecislaus, @, Ⓒ, lC, Bez.\nHdtm."
+  },
+  {
+    "clean": "Zakrzewski Vinzenz, Ⓒ, ⊕C, Ph. Dr., H.\nR., Mitgl. der Ak. d. Wiss. in Krakau,\no. ö. Prof. der Weltgeschichte u. Dir.\nder allg. geschichtl. Abt. im histor.\nSeminar.",
+    "noisy": "Zakrzowski Vimzonz, [C], Gc, Ph. Dr., H \nF., wilgl, der Ak. d® uiss. in Krakau,\no. ö. Pros. der Weltgosohichfc u  Dir.\ndcr allg. geschichtl. Abt. im histor®\nSeninar®"
+  },
+  {
+    "clean": "Wolf Robert, LO-R., Ⓒ, ⊕C.",
+    "noisy": "Wolf Robcrt  LO-m., C,, ⊕C."
+  },
+  {
+    "clean": "Baader Karl, EKO-R. 3., Ⓒ, ⊕C.",
+    "noisy": "Raauer Karl, EKO-F. 3., (C)  Gc."
+  },
+  {
+    "clean": "Marchlewski Leon, ⊕C, Ph. Dr., o. ö.\nProf. für angewandte med. Chemie.",
+    "noisy": "Marchlowski Leon, Bc, Ph. Dr., o® ö.\nProf. sür amgewandte mod. Chomie."
+  },
+  {
+    "clean": "Tyszkowski Stanislaus, Ⓒ, ⊕C, Bez. Ob.\nKmsr., Leiter.",
+    "noisy": "Tyszkowski Stanislaus, .  tC, 8ez. Ob.\nKmsr., Leiter."
+  },
+  {
+    "clean": "Starosolski Konstantin, ⊕C, Bez. Kmsr.",
+    "noisy": "5tarosolski Konstautin. Bc, Bez. Kmsr."
+  },
+  {
+    "clean": "58. Skałat.",
+    "noisy": "58. skałaf."
+  },
+  {
+    "clean": "Russocki Bronislaus, Gf., ⊕C,",
+    "noisy": "Russocki 8ronislaus,, Gf., ⊕C,"
+  },
+  {
+    "clean": "Bächt Richard, GVK. m. K., Ⓜ, Ⓒ, ⊕C.",
+    "noisy": "Bächl Richard, GVK.\n m. K., (M), Ⓒ, ⊕C."
+  },
+  {
+    "clean": "43. Nowy Targ.",
+    "noisy": "43. Nowy Targ."
+  },
+  {
+    "clean": "Nowakowski Josef, ⊕C,",
+    "noisy": "Nowakowski Josef, dc."
+  },
+  {
+    "clean": "Kuryłowicz Ludwig, ⊕C, Bez. Kmsr.",
+    "noisy": "Kuryłowicz Ludwig, ao, Bcz. Kmsr."
+  },
+  {
+    "clean": "Nowotny Franz, M. Dr.; für Laryngologie,\nRhinologie u. Otologie.",
+    "noisy": "Nowotny Franz, M. Dr.; fiir Laryugoiogie,\nRhinoIogie u. Otologio."
+  },
+  {
+    "clean": "Friess Oskar, Ⓒ, ⊕C.",
+    "noisy": "Friess Oskar, Q, tC®"
+  },
+  {
+    "clean": "Podobiński Kasimir, ⊕C,",
+    "noisy": "Podobiński Kasinir, *Bc,"
+  },
+  {
+    "clean": "44. Peczeniżyn.",
+    "noisy": "44® Peczeniżyu."
+  },
+  {
+    "clean": "Braun Stanislaus, M. Dr., Priv. Doz. für\nGeburtsh. u. Gynäkologie, m. d. T. e.\na. o. Prof.",
+    "noisy": "Braun Stanislaus, M. Dr., Priv. Doz® für\nGcburtsh. u. Gynäkolugio, m. d. T. e.\na. o. Prof."
+  },
+  {
+    "clean": "36. Lisko.",
+    "noisy": "36. Lisko."
+  },
+  {
+    "clean": "Betzwar Franz, GVK. m. K., Ⓒ, ⊕C.",
+    "noisy": "Betzwar Franz, GVK. m. K., Ⓒ, Gc."
+  },
+  {
+    "clean": "38. Mościska.",
+    "noisy": "38. Mościska®"
+  },
+  {
+    "clean": "Strusiński Julius, ⊕C,",
+    "noisy": "Strisiński Julius, ⊕C,"
+  },
+  {
+    "clean": "Mundigler Josef, Ⓒ, ⊕C.",
+    "noisy": "Mundig1er Jo\nsef, (C), fC."
+  },
+  {
+    "clean": "Sheybal Franz Xaver, Ⓒ, ⊕C, Bez. Ob.\nKmsr., m. d. T. e. Bez. Hptm.",
+    "noisy": "Sheybal Framz Xavcr, [C], dc, Bez. Ob.\nKmsr.  m. d. T. e. Bez. Hptnn."
+  },
+  {
+    "clean": "Schneller Edl. v. Mohrthal August, Ⓒ, Ⓚ, Ⓜ, ⊕C, Bau-Ob. Rchgs. R.",
+    "noisy": "Schueller Edi. v. MohrthaI August, O, K, N, @C, Bau-Ob. Rchns. R."
+  },
+  {
+    "clean": "Domański Stanislaus, ⊕C, M. & Chir.\nDr., Mag. der Geburtsh., a. o. Prof.\nder Elektrotherapie.",
+    "noisy": "Domański Stanislaus, ae, M. & Chir.\nDr., Mkg. dor Geburtsh., a. e. Prof.\ndcr Elektrotherapie."
+  },
+  {
+    "clean": "Wesołowski Adam, Ⓒ, ⊕C, Statth. Sekr. (zuget.).",
+    "noisy": "Wesołowski A\ndam, ,, fC, Statth, Sekr® (zuget.)."
+  },
+  {
+    "clean": "Janczewski Eduard, Rit. v., Ⓒ, ⊕C, Ph.\nDr., Mitgl. der Ak. d. Wiss. in Krakau,\no. ö. Prof. der Anatomie u. Physiologie\nder Pflanzen.",
+    "noisy": "Janezewski Eduard, Rit, v., C, \ndc, Ph®\nDr., Mitgl. der Ak. d. Wiss. in Krakau,\no. ö. Prxf. dor Anatomie u  Physiologie\nded Pf1anzen."
+  },
+  {
+    "clean": "Hauer Anton, Ⓒ, ⊕C.",
+    "noisy": "Hauer Antom, (C), «BC."
+  },
+  {
+    "clean": "Stangelberger Franz, Ⓜ, Ⓒ, ⊕C, ott. MO. 4., Gem. R. u. Mitgl. des Bez. Schulrates etc.",
+    "noisy": "stangelberger Framz, (M), O, @C, olt. MO. 4®, Gem. R® u. MitgI. des 8ez. Schulrates ete."
+  },
+  {
+    "clean": "Ryška Franz, Ⓜ, ⊕C, Hptm. Auditor.",
+    "noisy": "Ryška Franz, m  *Rc, Hptm. Auditor,"
+  },
+  {
+    "clean": "Czartoryski Adam, Gf., Ⓜ, Ⓒ, ⊕C, Käm., Bez. Hptm.",
+    "noisy": "Czarloryski Adam, Gf., N, C. fC, Käm., Bez. Hptnn."
+  },
+  {
+    "clean": "Hoyer Heinrich, ⊕C, Ph. Dr., o. ö. Prof.\nder vergl. Anatomie.",
+    "noisy": "Hoycr Heinrich, «BC, Ph  Dr., o. e. Prot.\nder aerg1. Amatomie."
+  },
+  {
+    "clean": "Morawski Kasimir, EKO-R. 3., Ⓒ, ⊕C,\nPh. Dr., H. R., Mitgl. der Ak. d. Wiss.\nin Prag u. Krakau, Mitgl. des Herrenh.,\no. ö. Prof. der klass. Philologie.",
+    "noisy": "Morawski Kasimir, EKO-R. 3,, C, eC,\nPh. Dr., H® R., Mitgl. der Ak. d, Wiss.\nin Prag u. Krakau, Milgl® dcs Henrenh..\no. ö. Prof. der klass. Philologie."
+  },
+  {
+    "clean": "Wicherkiewicz Boleslaus, Ⓒ, ⊕C, M. Dr.,\nH. R., o. ö. Prof. der Augenhlkde.",
+    "noisy": "Wicherkiewicz Roleslaus, Ⓒ. ⊕C, M. Dr.,\nH. R., o. c. Prot. der Augenhlkde."
+  },
+  {
+    "clean": "Strzelbicki Miecislaus, Ⓒ, ⊕C, Bez.\nHptm., m. T. u. Char. e. Statth. R.",
+    "noisy": "Strzelbicki Miecislaus  Ⓒ, *Bo, Bez.\nHptm., m. T. u. Char. e. Statth. R."
+  },
+  {
+    "clean": "71. Wadowice.",
+    "noisy": "71, Wadowice."
+  },
+  {
+    "clean": "1. Werth Albert, Ⓒ, D3., Ⓜ, ⊕C, Major.",
+    "noisy": "1. Werth Albert, [C],, b3\n., @, tC, Major."
+  },
+  {
+    "clean": "Chrząszczewski Thaddäus, Ⓜ,\n⊕C, J. Dr.,",
+    "noisy": "Chrząszczewpki Thaddäus, WY),\nBc, J. Dr.,"
+  },
+  {
+    "clean": "Arnold Gustav, Ⓒ, ⊕C, J. Dr.",
+    "noisy": "Arnold Gustav, (g), ac, J  Dr."
+  },
+  {
+    "clean": "Pogłodowski v. Przytyk Anton, Rit., Ⓜ,\nⒸ, ⊕C, Statth. R., Leiter der Bez.\nHptmschft.",
+    "noisy": "Pogłodowski v. Przytyk Anton  Rit., (M),\nO. ac, Statfh. K., Leiter dvr Bez.\nHptmschst."
+  },
+  {
+    "clean": "Pogorzelski-Wczele Dionys, ⊕C,\nJ. Dr.,",
+    "noisy": "Pogorzelski-Wczcle Dionys,, ⊕C,\nJ, Dr.,"
+  },
+  {
+    "clean": "Hoffmann Andreas, ⊕C,",
+    "noisy": "Hoffmanm Andreas, do,"
+  },
+  {
+    "clean": "53. Ropczyce.",
+    "noisy": "53. Ropezyce."
+  },
+  {
+    "clean": "Habdank-Hankiewicz Felix, Rit. v., Ⓒ, ⊕C.",
+    "noisy": "Habdauk-Hankiewicz Felix, Rit. v., {cc}}, Gc."
+  },
+  {
+    "clean": "Schubert Franz Xav., Ⓒ, ⊕C, kais. R.",
+    "noisy": "Schubert Framz Xav , e,, ⊕C. kaid. R."
+  },
+  {
+    "clean": "Pareński Stanislaus, ⊕C, M. & Chir. Dr.,\nMag. der Geburtsh., a. o. Prof. für med.\nDiagnostik.",
+    "noisy": "Pareński Stanislauz, gb\n, M. & Chir. Dr. \nMag, der Geburlsh., a. o. Prof. für med®\nDiagnosfik."
+  },
+  {
+    "clean": "32. Krosno.",
+    "noisy": "32. Krosno,"
+  },
+  {
+    "clean": "Stubenvoll Heinrich, ⊕C, J. Dr., Bez.\nKmsr.",
+    "noisy": "Stubonvoll Heinrioh,, 8C, J. Dr,, Bez.\nKmsr."
+  },
+  {
+    "clean": "Nitsch Roman, M. Dr.; für Bakteriologie.",
+    "noisy": "Nitsch Romam, M® Dr.; für Baktoviologie."
+  },
+  {
+    "clean": "Gatti Edl. v. Campofiore Emmerich, Ⓜ, ⊕C, Hptm.",
+    "noisy": "Gatti Edl. v. Campotiore Emmerich, rm, ⊕C, Hptn."
+  },
+  {
+    "clean": "Jaworczykowski Kasimir, Ⓜ, Ⓒ, ⊕C, Bez.\nOb. Kmsr.",
+    "noisy": "Jaworczykowsk\ni Kasimir  (e), c, 3c, Bez.\nOb. Knsr."
+  },
+  {
+    "clean": "Zarliński Hieronymus, ⊕C, Bez. Kmsr.",
+    "noisy": "sarliński Hierknymus, «RC  mez. Knsr."
+  },
+  {
+    "clean": "Taubert Max, Ⓜ, Ⓒ, ⊕C, Landw. Leut. Rchgsf.",
+    "noisy": "Taubert wax, N,, ©., *Bc, Landl. Leut. Rchgsf."
+  },
+  {
+    "clean": "54. Rudki.",
+    "noisy": "54. Fudkg."
+  },
+  {
+    "clean": "Biliński Stanislaus, Ⓒ, ⊕C, Bez. Kmsr.",
+    "noisy": "ziliński Slanislazs  Q, ⊕C. Bez. Kmsr."
+  },
+  {
+    "clean": "48. Przemyśl.",
+    "noisy": "48. Przemyśl."
+  },
+  {
+    "clean": "Biedermann Stanislaus, GVK. m. K., Ⓒ,\n⊕C, Statth. Sekr., Leiter.",
+    "noisy": "Bicdermann Stanislaus, GVK, m. K., c,\n3C,,;, Statth. Sekr.. Leiftr."
+  },
+  {
+    "clean": "Miodoński Adam, Ⓒ, ⊕C, Ph. Dr., o. ö.\nProf. der klass. Philologie.",
+    "noisy": "Miodoński Adam, [C], @C,, Ph. Dr., o. ö \nProt. dor k1ass. Philologie."
+  },
+  {
+    "clean": "Łoś Johann, ⊕C, Ph. Dr., o. ö. Prof. der\nslav. Philologie.",
+    "noisy": "ŁoS Johann, fC, Ph. Dk®, o. ö. Prof® der\nslav. Philologie."
+  },
+  {
+    "clean": "Nowicki Stanislaus, ⊕C, J. Dr.,",
+    "noisy": "Nowicki Stamirlaus, fC, J. Dr.,"
+  },
+  {
+    "clean": "Piltz Johann, ⊕C, M. Dr., a. o. Prof. der\nPsychiatrie u. Nervenpathologie.",
+    "noisy": "Piitz Johanu  de, M. Dr ,, a. o  Prof. der\nPsychiatrie u. Nervenpathologie."
+  },
+  {
+    "clean": "2. Putsek Johann, MVK., Ⓒ, D3., Ⓜ, ⊕C, Oberstlt.",
+    "noisy": "2. Pulsek Johann, MVK., O, D3., Ⓜ, fC, Obeistit®"
+  },
+  {
+    "clean": "Kruger Franz, EKO-R. 3., Ⓒ, ⊕C.",
+    "noisy": "Krugor Franz, EKO-R. 3., Ⓒ, ez."
+  },
+  {
+    "clean": "Hofmann Eduard, Ⓜ, Ⓒ, ⊕C, Bez. Ob. Kmsr.",
+    "noisy": "Hofmamn Eduard, rn, [C], 3e, Bez. Ob. Knnsr."
+  },
+  {
+    "clean": "Außerordentliche Professoren.",
+    "noisy": "Außerordcntliohe Professoren."
+  },
+  {
+    "clean": "Professoren.",
+    "noisy": "Professorey."
+  },
+  {
+    "clean": "Sadowski Marian, Ⓜ, ⊕C, Bez. Ob. Kmsr.",
+    "noisy": "Sadowski Marian, (M), eC, Bez  Ob. Krnsr®"
+  },
+  {
+    "clean": "Surzycki Stephan, Ph. Dr., a. o. Prof. für\nLandwirtsch. Lehre.",
+    "noisy": "Surzycki Stephan, Ph. Dr,, a. o. Prof. für\nLandwirtsch. Lcrre."
+  },
+  {
+    "clean": "Droba Stanislaus, M. Dr.; für Bakterio-\nlogie.",
+    "noisy": "Droba Stanislaus, M. Dr ; für B\nakterio-\nlogie "
+  },
+  {
+    "clean": "Doerr Robert, Ⓜ, ⊕C, M. Dr.",
+    "noisy": "Docrr Robe\nrt. (M). 3c, M. Dr."
+  }
+]

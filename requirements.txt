@@ -1,0 +1,11 @@
+requests
+pandas
+jiwer
+ipywidgets
+timm
+transformers
+accelerate
+datasets
+peft
+trl
+bitsandbytes
